@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liuren.sencium.org/sitemap.xml
